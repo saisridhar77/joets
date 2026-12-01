@@ -6,7 +6,7 @@ export default function Footer() {
     <>
       <footer className="footer">
         <div>
-          <div className="brand">{business.name}</div>
+          <div className="foot-brand">{business.name}</div>
           <p>{business.tagline}<br />{business.location}</p>
         </div>
         <div>

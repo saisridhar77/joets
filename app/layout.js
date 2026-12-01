@@ -1,19 +1,19 @@
 import "./globals.css";
-import { Fraunces, Inter } from "next/font/google";
+import { Gloock, Newsreader, Caveat } from "next/font/google";
 
-const display = Fraunces({ subsets: ["latin"], variable: "--font-display", display: "swap" });
-const body = Inter({ subsets: ["latin"], variable: "--font-body", display: "swap" });
+const display = Gloock({ subsets: ["latin"], weight: "400", variable: "--font-display", display: "swap" });
+const body = Newsreader({ subsets: ["latin"], style: ["normal", "italic"], adjustFontFallback: false, variable: "--font-body", display: "swap" });
+const hand = Caveat({ subsets: ["latin"], variable: "--font-hand", display: "swap" });
 
 export const metadata = {
-  title: "Joet's Guest House, Bogmalo Beach, Goa",
-  description: "Beachfront suites, bar and restaurant at Bogmalo Beach, Goa. Sample design preview.",
+  title: "Joet's Guest House, Bar & Restaurant, Bogmalo Beach, Goa",
+  description: "Beach Front Guest House, bar and restaurant at Bogmalo Beach, Goa. Sample design preview.",
 };
-
-export const viewport = { themeColor: "#0b2a33" };
+export const viewport = { themeColor: "#0f4c4a" };
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className={`${display.variable} ${body.variable}`}>
+    <html lang="en" className={`${display.variable} ${body.variable} ${hand.variable}`}>
       <body>{children}</body>
     </html>
   );
